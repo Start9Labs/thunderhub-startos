@@ -1,13 +1,13 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '0.19.1:2',
+  version: '0.19.1:3',
   releaseNotes: {
-    en_US: `Now maintained by Start9 and published in the Start9 Registry.`,
-    es_ES: `Ahora lo mantiene Start9 y se publica en el Start9 Registry.`,
-    de_DE: `Wird jetzt von Start9 gepflegt und in der Start9 Registry veröffentlicht.`,
-    pl_PL: `Teraz utrzymywany przez Start9 i publikowany w Start9 Registry.`,
-    fr_FR: `Désormais maintenu par Start9 et publié dans le Start9 Registry.`,
+    en_US: 'Maintenance release with no user-visible changes.',
+    es_ES: 'Versión de mantenimiento sin cambios visibles para el usuario.',
+    de_DE: 'Wartungsversion ohne für Nutzer sichtbare Änderungen.',
+    pl_PL: 'Wydanie konserwacyjne bez zmian widocznych dla użytkownika.',
+    fr_FR: 'Version de maintenance sans changement visible pour l’utilisateur.',
   },
   migrations: {
     up: async ({ effects }) => {},
